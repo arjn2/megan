@@ -1,4 +1,4 @@
-# megan-aics
+# megan
 
 Enhanced Style-GAN based training model which extends dataset by generating new variants without compromising quality of generation.
 
