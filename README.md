@@ -33,6 +33,6 @@ Mixed (Real+generated data) MODEL
 
 # References
 ```
-https://github.com/arjn2/MalDICT-reference
+MalDICT
 Dikedataset benign github
 ```
